@@ -1,0 +1,199 @@
+{
+  "books": [
+    {
+      "id": "bk_ae2538c7-9aad-48dd-9a77-3ebae9fbe871",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "isbn": "9780132350884",
+      "category": "Software Engineering",
+      "publishedYear": 2008,
+      "totalCopies": 3,
+      "availableCopies": 2,
+      "shelfLocation": "CS-A1",
+      "description": "A handbook of agile software craftsmanship.",
+      "createdAt": "2026-10-25T04:37:17.807Z",
+      "updatedAt": "2026-12-02T04:37:17.807Z"
+    },
+    {
+      "id": "bk_76db9c95-3b5d-4d7c-aa25-cff484347e19",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt, David Thomas",
+      "isbn": "9780135957059",
+      "category": "Software Engineering",
+      "publishedYear": 2019,
+      "totalCopies": 2,
+      "availableCopies": 2,
+      "shelfLocation": "CS-A2",
+      "description": "Your journey to mastery, 20th anniversary edition.",
+      "createdAt": "2026-10-25T04:37:17.807Z",
+      "updatedAt": "2026-10-25T04:37:17.807Z"
+    },
+    {
+      "id": "bk_7c947ceb-153c-48ef-8f6d-9bb269be2731",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "isbn": "9781449373320",
+      "category": "Distributed Systems",
+      "publishedYear": 2017,
+      "totalCopies": 2,
+      "availableCopies": 2,
+      "shelfLocation": "CS-B4",
+      "description": "The big ideas behind reliable, scalable, and maintainable systems.",
+      "createdAt": "2026-10-30T04:37:17.807Z",
+      "updatedAt": "2026-10-30T04:37:17.807Z"
+    },
+    {
+      "id": "bk_ae3d1961-baa5-456d-8923-f9963cc3779f",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "isbn": "9780441172719",
+      "category": "Science Fiction",
+      "publishedYear": 1965,
+      "totalCopies": 1,
+      "availableCopies": 0,
+      "shelfLocation": "FIC-S1",
+      "description": "Epic science fiction novel set on the desert planet Arrakis.",
+      "createdAt": "2026-11-04T04:37:17.807Z",
+      "updatedAt": "2026-11-16T04:37:17.807Z"
+    },
+    {
+      "id": "bk_832d2f33-a19e-450e-a012-74343eff612b",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "isbn": "9780735211292",
+      "category": "Self-Help",
+      "publishedYear": 2018,
+      "totalCopies": 4,
+      "availableCopies": 4,
+      "shelfLocation": "SH-C2",
+      "description": "An easy & proven way to build good habits & break bad ones.",
+      "createdAt": "2026-11-09T04:37:17.807Z",
+      "updatedAt": "2026-11-09T04:37:17.807Z"
+    },
+    {
+      "id": "bk_b912890f-4df8-42ea-b1bd-0b0e07840570",
+      "title": "1984",
+      "author": "George Orwell",
+      "isbn": "9780451524935",
+      "category": "Classic Fiction",
+      "publishedYear": 1949,
+      "totalCopies": 3,
+      "availableCopies": 3,
+      "shelfLocation": "FIC-C3",
+      "description": "Dystopian social science fiction novel and cautionary tale.",
+      "createdAt": "2026-11-09T04:37:17.807Z",
+      "updatedAt": "2026-11-09T04:37:17.807Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_6a3dce1e-726c-468a-b1ad-9abafa6c4298",
+      "membershipNumber": "LIB-0001",
+      "name": "System Admin",
+      "email": "admin@library.local",
+      "phone": "555-0100",
+      "role": "admin",
+      "active": true,
+      "passwordHash": "865d7f0d3f50463eb0d0a7889c86c6d0:593e590aeb8054208bcbdd1f72dc6c57331ee8ea425e30c73d7179b9fd97445cbdf229e378312e82c2e82306f50827f619474b0fc38c1bed369c88e264892a8e",
+      "createdAt": "2026-10-05T04:37:17.807Z",
+      "updatedAt": "2026-10-05T04:37:17.807Z"
+    },
+    {
+      "id": "usr_2c79642a-0456-4c9b-88b4-83c8626c1d48",
+      "membershipNumber": "LIB-0002",
+      "name": "Clara Oswald",
+      "email": "librarian@library.local",
+      "phone": "555-0101",
+      "role": "librarian",
+      "active": true,
+      "passwordHash": "79983ff721b7b76b0a2e742c23aa86c9:71f8bdc4b2000642db943a1e795bf4074a9849353870ddd2f4846dad115c5cb0071c16b3e05323fd7cb7bc38a2370ca23b498ce9cf52ea6e2b1bff5f644836e0",
+      "createdAt": "2026-10-20T04:37:17.807Z",
+      "updatedAt": "2026-10-20T04:37:17.807Z"
+    },
+    {
+      "id": "usr_22f2fdb2-aeb6-4a81-8168-d214b3e85639",
+      "membershipNumber": "LIB-0003",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "phone": "555-0102",
+      "role": "member",
+      "active": true,
+      "passwordHash": "588698d9b676391acf1002512bb0dc39:299557472f180625da70d01c1d398dda21c1485e6264e0be6f55ff23b6037b3d84c5d1d41292ada9557b4687ef4da72023e8832ba86b801859847e0bcd638694",
+      "createdAt": "2026-11-04T04:37:17.807Z",
+      "updatedAt": "2026-11-04T04:37:17.807Z"
+    },
+    {
+      "id": "usr_688ddcc1-ab12-4119-a393-2f10b7883279",
+      "membershipNumber": "LIB-0004",
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "phone": "555-0103",
+      "role": "member",
+      "active": true,
+      "passwordHash": "99b5c5db86984e7e85e3b6a00fc17372:953de6438457fa857d696ac277b7ada75a554802996ca212844eef841abc108a62b19c96186ddfed7ee48187a4b832c80c7ef825b17cab8433955ae3c395e8cb",
+      "createdAt": "2026-11-14T04:37:17.807Z",
+      "updatedAt": "2026-11-14T04:37:17.807Z"
+    }
+  ],
+  "loans": [
+    {
+      "id": "ln_8aaa6fa7-7325-4e2c-949b-9c3cab9f39fb",
+      "bookId": "bk_ae2538c7-9aad-48dd-9a77-3ebae9fbe871",
+      "userId": "usr_22f2fdb2-aeb6-4a81-8168-d214b3e85639",
+      "issuedBy": "usr_2c79642a-0456-4c9b-88b4-83c8626c1d48",
+      "status": "active",
+      "borrowedAt": "2026-12-02T04:37:17.807Z",
+      "dueDate": "2026-12-16T04:37:17.807Z",
+      "returnedAt": null,
+      "renewalCount": 0,
+      "overdueDays": 0,
+      "fineAmount": 0,
+      "finePaid": true,
+      "finePaidAt": null
+    },
+    {
+      "id": "ln_0a5202c9-9eb6-4dca-907b-5dd0fb5b1cc6",
+      "bookId": "bk_ae3d1961-baa5-456d-8923-f9963cc3779f",
+      "userId": "usr_688ddcc1-ab12-4119-a393-2f10b7883279",
+      "issuedBy": "usr_2c79642a-0456-4c9b-88b4-83c8626c1d48",
+      "status": "active",
+      "borrowedAt": "2026-11-16T04:37:17.807Z",
+      "dueDate": "2026-11-30T04:37:17.807Z",
+      "returnedAt": null,
+      "renewalCount": 0,
+      "overdueDays": 0,
+      "fineAmount": 0,
+      "finePaid": true,
+      "finePaidAt": null
+    },
+    {
+      "id": "ln_ead9d4d0-2924-4de6-b739-e6dc9e569527",
+      "bookId": "bk_76db9c95-3b5d-4d7c-aa25-cff484347e19",
+      "userId": "usr_22f2fdb2-aeb6-4a81-8168-d214b3e85639",
+      "issuedBy": "usr_2c79642a-0456-4c9b-88b4-83c8626c1d48",
+      "status": "returned",
+      "borrowedAt": "2026-11-09T04:37:17.807Z",
+      "dueDate": "2026-11-23T04:37:17.807Z",
+      "returnedAt": "2026-11-21T04:37:17.807Z",
+      "renewalCount": 0,
+      "overdueDays": 0,
+      "fineAmount": 0,
+      "finePaid": true,
+      "finePaidAt": null
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res_03e52f63-b1be-4df4-8589-7336ac152bf2",
+      "bookId": "bk_ae3d1961-baa5-456d-8923-f9963cc3779f",
+      "userId": "usr_22f2fdb2-aeb6-4a81-8168-d214b3e85639",
+      "status": "pending",
+      "queuePosition": 1,
+      "readyAt": null,
+      "expiresAt": null,
+      "fulfilledAt": null,
+      "createdAt": "2026-12-03T04:37:17.807Z",
+      "updatedAt": "2026-12-03T04:37:17.807Z"
+    }
+  ]
+}
